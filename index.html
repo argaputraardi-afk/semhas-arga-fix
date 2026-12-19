@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7eee9">
+<meta name="description" content="A little birthday page for Pramess.">
+<title>Untuk Pramess ✨</title>
+<style>
+:root{--ink:#493d3b;--muted:#887773;--rose:#c98783;--cream:#fffaf6;--line:#eadbd4}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:#f7eee9;color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.cat-float{position:fixed;z-index:2;pointer-events:none;opacity:.16;font-size:24px;animation:drift 7s ease-in-out infinite}.cat-float.one{top:18%;left:5%}.cat-float.two{right:5%;top:62%;animation-delay:-3s}.cat-float.three{left:8%;bottom:8%;font-size:18px;animation-delay:-5s}@keyframes drift{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-13px) rotate(8deg)}}.cat-note{display:inline-block;margin:8px 0 0;padding:8px 13px;border:1px dashed #dfbdb4;border-radius:999px;color:#9c7770;font:12px Arial,sans-serif;letter-spacing:.4px;background:#fff8f4}.paw{color:#c98783;letter-spacing:5px;font-size:16px;margin:10px 0}
+.fall-layer{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:3}.fall{position:absolute;top:-12vh;opacity:0;animation:falling var(--dur,12s) linear infinite;animation-delay:var(--delay,0s);font-size:var(--size,17px);filter:drop-shadow(0 2px 2px #9b6b6620)}@keyframes falling{0%{transform:translate3d(0,-8vh,0) rotate(0deg);opacity:0}10%{opacity:.65}85%{opacity:.55}100%{transform:translate3d(var(--drift,35px),115vh,0) rotate(300deg);opacity:0}}
+button{font:inherit;cursor:pointer}
+.page{min-height:100svh;display:grid;place-items:center;padding:26px 18px;position:relative;overflow:hidden}
+.page:before,.page:after{content:"✦";position:absolute;color:#d7aaa0;opacity:.5;font-size:25px}
+.page:before{top:8%;left:10%}.page:after{right:9%;bottom:10%}
+.panel{width:min(100%,560px);background:rgba(255,250,246,.9);border:1px solid var(--line);border-radius:26px;padding:clamp(25px,6vw,48px);text-align:center;box-shadow:0 18px 60px #8c6b5b18}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(35px,9vw,58px);font-weight:normal;line-height:1.08;margin:18px 0}
+p{font-size:17px;line-height:1.8;color:#6c5a56}
+button.primary{border:0;border-radius:999px;background:var(--rose);color:white;padding:14px 25px;margin-top:18px;box-shadow:0 7px 18px #c9878344}
+button.primary:active{transform:scale(.98)}
+.hidden{display:none!important}
+.envelope{width:145px;height:105px;margin:25px auto 12px;position:relative;background:#e7bdb4;border-radius:7px;box-shadow:0 10px 25px #8c6b5b22}
+.envelope:before{content:"";position:absolute;inset:0;background:#dba9a1;clip-path:polygon(0 0,50% 58%,100% 0)}
+.envelope:after{content:"♥";position:absolute;left:0;right:0;top:38px;color:#fff8f3;font-size:25px}
+.letter{background:#fffdfb;border:1px solid var(--line);border-radius:16px;padding:25px;text-align:left;margin-top:22px}
+.letter p{font-size:16px;margin:0 0 14px}.sign{font-style:italic;text-align:right;margin-top:18px;color:#a56e6a}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}
+.photo{margin:0;background:white;padding:7px 7px 22px;border-radius:5px;box-shadow:0 6px 20px #493d3b16;transform:rotate(var(--r))}
+.photo img{display:block;width:100%;height:190px;object-fit:cover;border-radius:2px}
+.photo:nth-child(3n){grid-column:span 2}.photo:nth-child(3n) img{height:260px}
+.photo figcaption{font:11px Arial,sans-serif;color:#927d77;padding-top:9px;letter-spacing:1px}
+.endmark{font-size:38px;color:#c98783;margin:10px}
+footer{font:11px Arial,sans-serif;color:#a18e88;letter-spacing:1px;margin-top:26px}
+@media(max-width:390px){.photo img{height:155px}.photo:nth-child(3n) img{height:220px}}
+</style>
+</head>
+<body>
+<div class="cat-float one">🐾</div><div class="cat-float two">🐈</div><div class="cat-float three">🐾</div>
+<div class="fall-layer" aria-hidden="true">
+<span class="fall" style="left:7%;--dur:14s;--delay:-3s;--size:17px;--drift:35px">🌹</span>
+<span class="fall" style="left:19%;--dur:17s;--delay:-10s;--size:13px;--drift:-25px">♡</span>
+<span class="fall" style="left:34%;--dur:15s;--delay:-6s;--size:15px;--drift:28px">🌸</span>
+<span class="fall" style="left:49%;--dur:18s;--delay:-13s;--size:16px;--drift:-32px">♥</span>
+<span class="fall" style="left:65%;--dur:16s;--delay:-8s;--size:14px;--drift:24px">🌹</span>
+<span class="fall" style="left:79%;--dur:19s;--delay:-2s;--size:16px;--drift:-30px">♡</span>
+<span class="fall" style="left:92%;--dur:15s;--delay:-11s;--size:13px;--drift:20px">🌸</span>
+</div>
+<section class="page" id="start">
+  <main class="panel">
+    <div class="eyebrow">a little birthday note</div>
+    <div class="paw">· · · 🐾 · · ·</div>
+    <h1>Ada sesuatu<br>buat kamu.</h1>
+    <p>Nggak besar, cuma ingin menyampaikan beberapa hal baik di hari spesialmu.</p>
+    <div class="cat-note">disertai jejak kaki kecil 🐾</div>
+    <button class="primary" onclick="showLetter()">Buka perlahan ✨</button>
+    <footer>made with a little thought</footer>
+  </main>
+</section>
+
+<section class="page hidden" id="note">
+  <main class="panel">
+    <div class="eyebrow">for your special day</div>
+    <div class="paw">🐾　♡　🐾</div>
+    <div class="envelope" aria-hidden="true"></div>
+    <h1>Happy Birthday,<br>Pramess!</h1>
+    <p>20 December 2005 · 21st birthday</p>
+    <p>Semoga hari ini membawa banyak alasan untuk tersenyum.</p>
+    <div class="letter">
+      <p>Hai, Pramess.</p>
+      <p>Selamat ulang tahun, yaa. Semoga di umur yang baru ini, hal-hal baik semakin sering datang ke hidupmu. Semoga kamu selalu diberi kesehatan, kebahagiaan, hati yang tenang, dan dikelilingi orang-orang baik.</p>
+      <p>Aku juga mau bilang terima kasih. Terima kasih sudah pernah hadir, menemani, berbagi cerita, dan menjadi bagian dari beberapa hal baik yang akan tetap aku ingat. Mungkin sederhana, tapi aku menghargai itu.</p>
+      <p>Semoga apa pun yang sedang kamu usahakan sekarang diberi jalan yang lancar. Semoga sempro-nya dimudahkan, diberi kelancaran sampai semhas, dan semua proses yang kamu jalani berakhir dengan hasil yang membanggakan.</p>
+      <p>Kalau suatu hari ada hal yang terasa berat, semoga kamu selalu menemukan alasan untuk tetap kuat dan percaya bahwa hal baik juga sedang menuju ke kamu.</p>
+      <p>Pokoknya, semoga hidupmu baik-baik saja—bahkan jauh lebih baik dari yang kamu bayangkan. Jangan lupa bahagia dan tetap jadi Pramess yang aku kenal.</p>
+      <div class="sign">sekali lagi, selamat ulang tahun 🤍</div>
+    </div>
+    <button class="primary" onclick="showGallery()">Lihat sedikit kenangan →</button>
+  </main>
+</section>
+
+<section class="page hidden" id="memories">
+  <main class="panel">
+    <div class="eyebrow">little moments</div>
+    <div class="paw">🐈　🐾　♡</div>
+    <h1>Beberapa potongan<br>yang tersimpan.</h1>
+    <p>Semoga nanti ada lebih banyak hal baik untuk dikenang.</p>
+    <div class="gallery">
+      <figure class="photo" style="--r:-2deg"><img src="assets/pramess-1.jpg" alt="Foto Pramess 1"><figcaption>little moments ✦</figcaption></figure>
+      <figure class="photo" style="--r:2deg"><img src="assets/pramess-2.jpg" alt="Foto Pramess 2"><figcaption>one of a kind</figcaption></figure>
+      <figure class="photo" style="--r:1deg"><img src="assets/pramess-3.jpg" alt="Foto Pramess 3"><figcaption>keep smiling ♡</figcaption></figure>
+      <figure class="photo" style="--r:-2deg"><img src="assets/pramess-4.jpg" alt="Foto Pramess 4"><figcaption>good days</figcaption></figure>
+      <figure class="photo" style="--r:2deg"><img src="assets/pramess-5.jpg" alt="Foto Pramess 5"><figcaption>sweet memories</figcaption></figure>
+      <figure class="photo" style="--r:-1deg"><img src="assets/pramess-6.jpg" alt="Foto Pramess 6"><figcaption>stay lovely</figcaption></figure>
+      <figure class="photo" style="--r:1deg"><img src="assets/pramess-7.jpg" alt="Foto Pramess 7"><figcaption>and keep shining ✨</figcaption></figure>
+    </div>
+    <div class="endmark">♡</div>
+    <div class="cat-note">purr-fect wishes for you 🐈</div>
+    <h1 style="font-size:35px">Be happy, Pramess.</h1>
+    <p>Semoga semesta selalu punya banyak cara untuk baik sama kamu.</p>
+    <footer>this little page was made just for you</footer>
+  </main>
+</section>
+<script>
+function showLetter(){document.getElementById('start').classList.add('hidden');document.getElementById('note').classList.remove('hidden');window.scrollTo(0,0)}
+function showGallery(){document.getElementById('note').classList.add('hidden');document.getElementById('memories').classList.remove('hidden');window.scrollTo(0,0)}
+</script>
+</body></html>
